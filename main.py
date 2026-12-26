@@ -4,6 +4,7 @@ from tkinter import messagebox
 import threading
 import time
 import queue
+import pydirectinput
 
 import pyautogui
 from pynput import mouse, keyboard
@@ -324,7 +325,15 @@ def clicker_worker(x, y):
         while not stop_event.is_set():
 
             # Нажатие E
-            pyautogui.press("e")
+            # pyautogui.press("E")
+            pydirectinput.keyDown("e")
+            try:
+                stop_event.wait(0.15)
+            finally:
+                pydirectinput.keyUp("e")
+
+            if stop_event.is_set():
+                break
 
             # Пауза 0.5 секунды
             if stop_event.wait(AFTER_E_DELAY):
