@@ -1,4 +1,5 @@
 # Rob Run Clicker
+<img width="389" height="549" alt="Screenshot_1" src="https://github.com/user-attachments/assets/9a9d4b65-4eda-497f-90f1-894485d71e35" />
 
 Небольшой автокликер для игры Rob Run с графическим интерфейсом на Python.
 
